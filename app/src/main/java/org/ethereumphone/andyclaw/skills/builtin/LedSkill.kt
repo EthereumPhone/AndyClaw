@@ -46,7 +46,7 @@ class LedSkill(
 
     override val baseManifest = SkillManifest(
         description = buildString {
-            append("Control the 3×3 LED matrix on the back of the dGEN1 device. ")
+            append("Control the 3×3 LED matrix on the front of the dGEN1 device. ")
             append("Display built-in patterns, create custom static patterns, ")
             append("run multi-frame animations, or control individual LEDs. ")
             append("The grid is 3 rows × 3 columns (indices 0–2). ")
